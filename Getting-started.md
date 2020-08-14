@@ -15,14 +15,14 @@ _The following steps assume the module has been placed in ServerScriptService_
 
 QueueService must be required for your code to reference the module. This can be accomplished by adding the following line to the beginning of each script that references the module:
 ```lua
-    local ServerScriptService = game:GetService("ServerScriptService")
-    local QueueService = require(ServerScriptService .MainModule) 
+local ServerScriptService = game:GetService("ServerScriptService")
+local QueueService = require(ServerScriptService .MainModule) 
 ```
 ### Alternative option
 
 If you chose to reference the module using it's _AssetId_ you must add the following line to each script that references the module as opposed to the code shown above:
 ```lua
-    local QueueService = require(5555378923)
+local QueueService = require(5555378923)
 ```
 # What's next?
 
