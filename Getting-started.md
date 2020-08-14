@@ -8,6 +8,7 @@ You can do this by getting the module [from the Roblox site](https://www.roblox.
 
 The module may also be required using it's _AssetId_ as opposed to adding a new module to your place, steps for this method will be shown below.
 
+
 # Accessing the module
 
 _The following steps assume the module has been placed in ServerScriptService_
@@ -22,5 +23,3 @@ QueueService must be required for your code to reference the module. This can be
 If you chose to reference the module using it's _AssetId_ you must add the following line to each script that references the module as opposed to the code shown above:
 
     local QueueService = require(5555378923)
-    
-
