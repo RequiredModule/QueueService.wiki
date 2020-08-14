@@ -6,7 +6,7 @@ You can do this by getting the module [from the Roblox site](https://www.roblox.
 
 ### Alternative option
 
-You can also require the module using the _AssetId_ as opposed to adding a new module to your place, steps for this method will be shown below.
+The module may also be required using it's _AssetId_ as opposed to adding a new module to your place, steps for this method will be shown below.
 
 # Accessing the module
 
