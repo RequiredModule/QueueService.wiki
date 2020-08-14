@@ -12,7 +12,7 @@ The module may also be required using it's _AssetId_ as opposed to adding a new 
 
 _The following steps assume the module has been placed in ServerScriptService_
 
-QueueService must be required for your code to reference the module. To do this you must add the following line to the beginning of each script that references the module:
+QueueService must be required for your code to reference the module. This can be accomplished by adding the following line to the beginning of each script that references the module:
 
     local ServerScriptService = game:GetService("ServerScriptService")
     local QueueService = require(ServerScriptService .MainModule) 
