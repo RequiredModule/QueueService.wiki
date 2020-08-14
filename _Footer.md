@@ -1,0 +1,1 @@
+Pridefully brought to you by RequiredModule
