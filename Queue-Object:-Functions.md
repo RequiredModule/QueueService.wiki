@@ -10,4 +10,23 @@ This page will reference each of them and their usage.
 * Return: nil
 * Note: QueueService handles players who leave the game automatically, using _RemovePlayer_ to do this is unnecessary
 
-### BindToCount( _Function_ function
+### BindToCount( _String_ name, _Function_ function )
+* Fires the given function every time the countdown ticks with the tick number as an argument
+* Return: nil
+
+### UnbindFromCount( _String_ name )
+* Unbinds the function given when _BindToCount_ was called
+* Return: nil
+
+### Teleport( )
+* Manually teleports players to the _PlaceId_ given when the queue was created (If it was given)
+* Return: nil
+
+### Start( )
+* Starts the main loop, the queue will not function until this is called
+* Return: nil
+
+### Cancel( )
+* Breaks every loop; deleting all queue data in the process
+* Return: nil
+
