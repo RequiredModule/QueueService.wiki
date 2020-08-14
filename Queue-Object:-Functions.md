@@ -13,7 +13,15 @@ This page will reference each of them and their usage.
 ### BindToCount( _String_ name, _Function_ function )
 * Fires the given function every time the countdown ticks with the tick number as an argument
 * Return: nil
+```lua
+--Example Usage--
 
+local function printTick(num)
+    print("Game starts in "..num.." seconds"
+end
+
+MyQueue:BindToCount("MyBind",printTick)
+```
 ### UnbindFromCount( _String_ name )
 * Unbinds the function given when _BindToCount_ was called
 * Return: nil
