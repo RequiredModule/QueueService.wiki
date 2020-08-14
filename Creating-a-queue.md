@@ -7,12 +7,11 @@ This code will accomplish the following:
 * Add players to the queue when they join the game
 * Print when the queue has initiated
 * Print when a player has been added/removed
-****
 
 
 
 
-
+```lua
     local Players = game:GetService("Players")
     local Server = game:GetService("ServerScriptService")
     
@@ -39,4 +38,4 @@ This code will accomplish the following:
     MyQueue.Initiated:Connect(function()
         print("Queue was initiated")
     end)
-
+```
