@@ -21,7 +21,7 @@ This code will accomplish the following:
     local MinStart = 15 --The minimum amount of people that can trigger the queue countdown
     local CountTime = 20 --The amount of time until the queue is initiated after MinStart is achieved
     
-    local QueueService = require(Server.QueueService)
+    local QueueService = require(Server.MainModule)
     local MyQueue = QueueService:Create(MaxPlayers,MinStart,CountTime)
     
     Players.PlayerAdded:Connect(function(player)
