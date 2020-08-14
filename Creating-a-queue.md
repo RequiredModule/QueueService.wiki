@@ -12,30 +12,30 @@ This code will accomplish the following:
 
 
 ```lua
-    local Players = game:GetService("Players")
-    local Server = game:GetService("ServerScriptService")
+local Players = game:GetService("Players")
+local Server = game:GetService("ServerScriptService")
     
-    --Queue Settings--
-    local MaxPlayers = 20 --The maximum players that can be added to the queue
-    local MinStart = 15 --The minimum amount of people that can trigger the queue countdown
-    local CountTime = 20 --The amount of time until the queue is initiated after MinStart is achieved
+--Queue Settings--
+local MaxPlayers = 20 --The maximum players that can be added to the queue
+local MinStart = 15 --The minimum amount of people that can trigger the queue countdown
+local CountTime = 20 --The amount of time until the queue is initiated after MinStart is achieved
     
-    local QueueService = require(Server.MainModule)
-    local MyQueue = QueueService:Create(MaxPlayers,MinStart,CountTime)
+local QueueService = require(Server.MainModule)
+local MyQueue = QueueService:Create(MaxPlayers,MinStart,CountTime)
     
-    Players.PlayerAdded:Connect(function(player)
-        MyQueue:AddPlayer(player)
-    end)
+Players.PlayerAdded:Connect(function(player)
+    MyQueue:AddPlayer(player)
+end)
     
-    MyQueue.PlayerAdded:Connect(function(player)
-        print(player.Name.." has been added to the MyQueue")
-    end)
+MyQueue.PlayerAdded:Connect(function(player)
+    print(player.Name.." has been added to the MyQueue")
+end)
     
-    MyQueue.PlayerRemoved:Connect(function(player)
-        print(player.Name.." has been removed from MyQueue")
-    end)
+MyQueue.PlayerRemoved:Connect(function(player)
+    print(player.Name.." has been removed from MyQueue")
+end)
     
-    MyQueue.Initiated:Connect(function()
-        print("Queue was initiated")
-    end)
+MyQueue.Initiated:Connect(function()
+    print("Queue was initiated")
+end)
 ```
