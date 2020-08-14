@@ -26,4 +26,4 @@ If you chose to reference the module using it's _AssetId_ you must add the follo
 
 # What's next?
 
-Once you have completed the steps above you can start creating your queues, the steps to start creating queues can be found [here.](https://github.com/RequiredModule/QueueService/wiki/Creating-a-queue)
+Once you have completed the steps above you can start creating your queues, the steps to accomplish this can be found [here.](https://github.com/RequiredModule/QueueService/wiki/Creating-a-queue)
