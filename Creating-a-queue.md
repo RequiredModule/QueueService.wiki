@@ -7,6 +7,7 @@ This code will accomplish the following:
 * Add players to the queue when they join the game
 * Print when the queue has initiated
 * Print when a player has been added/removed
+* Teleport players in queue to given PlaceId on initiation
 
 
 
@@ -19,6 +20,7 @@ local Server = game:GetService("ServerScriptService")
 local MaxPlayers = 20 --The maximum players that can be added to the queue
 local MinStart = 15 --The minimum amount of people that can trigger the queue countdown
 local CountTime = 20 --The amount of time until the queue is initiated after MinStart is achieved
+local PlaceId = 111111111 --The place to teleport the players to on completion (OPTIONAL)
     
 local QueueService = require(Server.MainModule)
 local MyQueue = QueueService:Create(MaxPlayers,MinStart,CountTime)
