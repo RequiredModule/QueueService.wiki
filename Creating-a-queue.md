@@ -24,6 +24,8 @@ local PlaceId = 111111111 --The place to teleport the players to on completion (
     
 local QueueService = require(Server.MainModule)
 local MyQueue = QueueService:Create(MaxPlayers,MinStart,CountTime)
+
+MyQueue:Start() --Starts the main loop
     
 Players.PlayerAdded:Connect(function(player)
     MyQueue:AddPlayer(player)
