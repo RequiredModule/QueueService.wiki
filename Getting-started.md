@@ -17,6 +17,8 @@ QueueService must be required for your code to reference the module. This can be
     local ServerScriptService = game:GetService("ServerScriptService")
     local QueueService = require(ServerScriptService .MainModule) 
 
+## Alternative option continued
+
 If you choose to reference the module using it's _AssetId_ you must add the following line to each script that references the module as opposed to the code shown above:
 
     local QueueService = require(5555378923)
